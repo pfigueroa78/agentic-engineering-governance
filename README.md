@@ -6,6 +6,10 @@ Agentic Engineering Governance explores a practical question: **how can software
 
 The repository proposes an umbrella approach tentatively called **Evidence-Governed Agentic Software Engineering (EGASE)**.
 
+## Try the hands-on example
+
+Start with the [developer and coding agent workshop](docs/agent-workshop.md) or run [Lab 01](labs/01-common-evidence/README.md) locally. The same unit tests pass in three scenarios, but only evidence from the candidate revision supports moving the change to review. The lab uses synthetic data and is a teaching example, not a reference verifier or release approval.
+
 ## EGASE component model
 
 Four complementary concerns form the emerging model:
